@@ -7,7 +7,7 @@ if [ "$#" -lt 1 ]; then
 fi
 
 # Full path to cpplint.py (update the path to where cpplint.py is located)
-CPPLINT_PATH="cpplint/cpplint.py"
+CPPLINT_PATH="cpplint.py"
 
 # Loop through all provided files and directories and run cpplint
 for target in "$@"; do
