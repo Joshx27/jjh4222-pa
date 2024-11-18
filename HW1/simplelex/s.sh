@@ -1,13 +1,7 @@
 #!/bin/bash
 
-# Check if a filename was provided as an argument
-if [ $# -eq 0 ]; then
-  echo "Usage: $0 <cpp_filename>"
-  exit 1
-fi
-
-# Set the C++ file and output binary names
-CPP_FILE=$1
+# Hardcode the C++ file name
+CPP_FILE="simplelex.cpp"
 OUTPUT_FILE=${CPP_FILE%.cpp}.out
 
 # Compile the C++ file
